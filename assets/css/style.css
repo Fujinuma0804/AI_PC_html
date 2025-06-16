@@ -1,0 +1,16 @@
+  .bg-circuit {
+    background-image: url('../../assets/img/fv_image.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-circuit111 {
+    background-image: url('../../assets/img/111.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+@keyframes scroll-text {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
