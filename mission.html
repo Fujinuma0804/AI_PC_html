@@ -1,273 +1,364 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ROYAL STORY</title>
-  <link rel="icon" href="./assets/img/favicon.png" type="image/x-icon">
-  <link rel="stylesheet" href="./assets/css/style.css">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL STORY</title>
+    <link rel="icon" href="./assets/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
 </head>
+
 <body class="bg-gray-900 text-white">
 
-  <header class="bg-[#041C36] fixed top-0 left-0 w-full z-50 shadow-lg">
-    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center h-16">
-        <!-- Logo -->
-        <div class="flex-shrink-0">
-          <img class="h-10" src="./assets/img/logo.png" alt="Royal Story Logo">
+    <header class="bg-[#041C36] fixed top-0 left-0 w-full z-50 shadow-lg">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="./index.html"><img class="h-10" src="./assets/img/logo.png" alt="Royal Story Logo"></a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-6 text-base">
+                    <li class="flex relative group">
+                        <a href="#" class="hover:text-teal-300">企業情報</a>
+                        <ul
+                            class="absolute bg-[#041C36] p-3 w-52 top-6 transform scale-0 group-hover:scale-100 transition duration-150 ease-in-out origin-top shadow-lg">
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./top_message.html"
+                                    target="_blank">代表メッセージ</a>
+                            </li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./mission.html"
+                                    target="_blank">ビジョン・ミッション</a>
+                            </li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./about_company.html"
+                                    target="_blank">会社概要</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="flex relative group">
+                        <a href="#" class="hover:text-teal-300">事業紹介</a>
+                        <ul
+                            class="absolute bg-[#041C36] p-3 w-64 top-6 transform scale-0 group-hover:scale-100 transition duration-150 ease-in-out origin-top shadow-lg">
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business01.html"
+                                    target="_blank">システム開発・ITソリューション</a></li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business02.html"
+                                    target="_blank">Web制作・デザイン</a></li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business03.html"
+                                    target="_blank">広告・プロモーション</a></li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business04.html"
+                                    target="_blank">外食事業</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <a href="./news.html" target="_blank" class="hover:text-teal-300">お知らせ</a>
+                    <a href="./contact.html" target="_blank" class="hover:text-teal-300">お問い合わせ</a>
+                    <a href="./privacy_policy.html" target="_blank" class="hover:text-teal-300">プライバシーポリシー</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="menu-button" class="text-white focus:outline-none cursor-pointer">
+                        ☰
+                    </button>
+                </div>
+            </div>
         </div>
 
-        <!-- Desktop Menu -->
-        <nav class="hidden md:flex space-x-6 text-base">
-          <a href="#" class="hover:text-teal-300">企業情報</a>
-          <a href="#" class="hover:text-teal-300">事業紹介</a>
-          <a href="#" class="hover:text-teal-300">お知らせ</a>
-          <a href="#" class="hover:text-teal-300">お問い合わせ</a>
-          <a href="#" class="hover:text-teal-300">プライバシーポリシー</a>
-        </nav>
+        <!-- Mobile Sidebar -->
+        <div id="mobile-menu"
+            class="md:hidden fixed top-0 right-0 w-2/3 h-full bg-[#062238] transform translate-x-full transition-transform duration-300 ease-in-out z-50">
+            <div class="p-4">
+                <button id="close-button" class="text-white text-2xl float-right cursor-pointer">×</button>
+                <nav class="mt-12 text-sm space-y-4">
 
-        <!-- Mobile Menu Button -->
-        <div class="md:hidden">
-          <button id="menu-button" class="text-white focus:outline-none">
-            ☰
-          </button>
+                    <a href="#" class="block hover:text-teal-300">企業情報</a>
+                    <ul
+                        class=" pl-3 w-52 text-white transform group-hover:scale-100 transition duration-150 ease-in-out origin-top">
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./top_message.html"
+                                target="_blank">代表メッセージ</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./mission.html"
+                                target="_blank">ビジョン・ミッション</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./about_company.html"
+                                target="_blank">会社概要</a>
+                        </li>
+                    </ul>
+                    <a href="#" class="block hover:text-teal-300">事業紹介</a>
+                    <ul
+                        class="pl-3 w-64  transform group-hover:scale-100 transition duration-150 ease-in-out origin-top">
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business01.html"
+                                target="_blank">システム開発・ITソリューション</a></li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business02.html"
+                                target="_blank">Web制作・デザイン</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business03.html"
+                                target="_blank">広告・プロモーション</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business04.html"
+                                target="_blank">外食事業</a>
+                        </li>
+                    </ul>
+                    <a href="./news.html" target="_blank" class="block hover:text-teal-300">お知らせ</a>
+                    <a href="./contact.html" target="_blank" class="block hover:text-teal-300">お問い合わせ</a>
+                    <a href="./privacy_policy.html" target="_blank" class="block hover:text-teal-300">プライバシーポリシー</a>
+                </nav>
+            </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Mobile Sidebar -->
-    <div id="mobile-menu" class="md:hidden fixed top-0 right-0 w-2/3 h-full bg-[#062238] transform translate-x-full transition-transform duration-300 ease-in-out z-50">
-      <div class="p-4">
-        <button id="close-button" class="text-white text-2xl float-right">×</button>
-        <nav class="mt-10 space-y-4 text-sm">
-          <a href="#" class="block hover:text-teal-300">企業情報</a>
-          <a href="#" class="block hover:text-teal-300">事業紹介</a>
-          <a href="#" class="block hover:text-teal-300">お知らせ</a>
-          <a href="#" class="block hover:text-teal-300">お問い合わせ</a>
-          <a href="#" class="block hover:text-teal-300">プライバシーポリシー</a>
-        </nav>
-      </div>
-    </div>
-  </header>
-  <main class="bg-[#041C36]">
-    <section class="bg-mission min-h-screen flex flex-col px-8 md:px-28 pt-[480px] relative">        <!-- Japanese Heading -->     
-        <p class="text-xl sm:text-3xl md:text-5xl font-bold leading-relaxed relative">
-          分野を超え、<br>“物語のある価値”を社会に届ける。
-        <div>
-          <img src="./assets/img/mission.png" alt="" class="absolute bottom-0 left-0 object-cover ">
-        </div>
-      </section>
-      <section class="bg-[#051a33] text-white py-20 px-4 sm:px-6 lg:px-16 text-center">
-        <div class="max-w-5xl mx-auto">
-          <!-- Section Title -->
-          <div class="grid place-items-center">
-            <img src="./assets/img/vision.png" alt="company">
-          </div>
-      
-          <!-- Venn Diagram -->
-          <div class="relative flex flex-col mt-10 sm:flex-row items-center justify-center gap-4 sm:gap-0">
-            <!-- Mission Circle -->
-            <div class="w-64 h-64 lg:w-[450px] lg:h-[450px] rounded-full border border-2 border-dotted border-white/40 bg-radial from-transparent from-50% to-230% to-white backdrop-blur-sm text-white flex flex-col items-center justify-center px-4 z-10 sm:mr-[-5rem]">
-              <h3 class="text-2xl font-bold lg:mb-24">ミッション</h3>
-              <p class="text-lg leading-relaxed">人と社会の“ストーリー”を<br>豊かにする。</p>
+    </header>
+    <main class="bg-[#041C36]">
+        <section class="bg-mission min-h-screen flex flex-col px-8 md:px-28 pt-[480px] relative">
+            <!-- Japanese Heading -->
+            <p class="text-xl sm:text-3xl md:text-5xl font-bold leading-relaxed relative">
+                分野を超え、<br>“物語のある価値”を社会に届ける。
+            <div>
+                <img src="./assets/img/mission.png" alt="" class="absolute bottom-0 left-0 object-cover ">
             </div>
-      
-            <!-- Center Logo Circle -->
-            <div class="absolute sm:static w-40 h-40 lg:w-[350px] lg:h-[350px] border border-2 border-dotted border-white/40 rounded-full bg-radial from-45% to-100% to-cyan-400/90 flex items-center justify-center z-20">
-              <img src="./assets/img/favicon.png" alt="Center Logo" class="w-16 h-16 sm:w-20 sm:h-20" />
-            </div>
-      
-            <!-- Vision Circle -->
-            <div class="w-64 h-64 lg:w-[450px] lg:h-[450px] rounded-full border border-2 border-dotted border-white/40 bg-radial from-transparent from-50% to-230% to-cyan-400 text-white flex flex-col items-center justify-center px-4 z-10 sm:ml-[-5rem]">
-              <h3 class="text-2xl font-bold mb-1 lg:mb-24">ビジョン</h3>
-              <p class="text-xl leading-relaxed">
-                挑戦と変化に強い、<br>現代型ビジネス集団へ。
-              </p>
-            </div>
-          </div>
-        </div>
-      </section> 
-      <section class=" bg-[#051a33] py-10 md:py-20 px-10">
-        <div class="flex flex-col lg:flex-row gap-7 items-center justify-center">
-          <div>
-            <img src="./assets/img/mission1.png" alt="" class="px-10">
-          </div>
-          <div class="xl:max-w-2xl lg:max-w-xl max-w-md text-xl">
-            <p>
-              ロイヤルストーリーは、ただの開発会社でも、制作会社でも、飲食企業でもありません。 私たちは「人」「ビジネス」「社会」の中にある課題や想いを、創造的に形にすることを使命としています。
-              その手段は、ITであり、デザインであり、広告であり、食の体験でもあります。 ジャンルの枠を超えて、お客様と共に“物語”を紡ぎ、価値のある変化を生み出す存在であり続けます。
-            </p>
-          </div>
-        </div>
-        <div class="flex flex-col lg:flex-row gap-7 items-center justify-center">
-          <div>
-            <img src="./assets/img/mission2.png" alt="" class="px-10">
-          </div>
-          <div class="xl:max-w-2xl lg:max-w-xl max-w-md text-xl">
-            <p>不確実性の高い時代において、必要なのは“多様性”と“実行力”。 ロイヤルストーリーは、1つの事業に依存せず、**常に挑戦と適応を繰り返す「変化型組織」**を目指します。</p><br>
+        </section>
+        <section class="bg-[#051a33] text-white py-20 px-4 sm:px-6 lg:px-16 text-center">
+            <div class="max-w-5xl mx-auto">
+                <!-- Section Title -->
+                <div class="grid place-items-center">
+                    <img src="./assets/img/vision.png" alt="company">
+                </div>
 
-            <ul class="list-disc pl-5 space-y-2">
-              <li>ビジネスの変化に柔軟に対応できるチーム力</li>
-              <li>分野を超えて連携し、シナジーを生み出す構造</li>
-              <li>自分たちのやり方を自分たちで創り続ける創造性</li>
-            </ul>
+                <!-- Venn Diagram -->
+                <div class="relative flex flex-col mt-10 sm:flex-row items-center justify-center gap-4 sm:gap-0">
+                    <!-- Mission Circle -->
+                    <div
+                        class="w-64 h-64 lg:w-[450px] lg:h-[450px] rounded-full border border-2 border-dotted border-white/40 bg-radial from-transparent from-50% to-230% to-white backdrop-blur-sm text-white flex flex-col items-center justify-center px-4 z-10 sm:mr-[-5rem]">
+                        <h3 class="text-2xl font-bold lg:mb-24">ミッション</h3>
+                        <p class="text-lg leading-relaxed">人と社会の“ストーリー”を<br>豊かにする。</p>
+                    </div>
 
-              <br><p>技術と創造、戦略と実行、人と人を結びながら、持続可能で柔軟なビジネスプラットフォームを築いていきます。</p>
-          </div>
-        </div>
-        <div class="flex flex-col lg:flex-row gap-7 items-center justify-center">
-          <div>
-            <img src="./assets/img/mission3.png" alt="" class="px-10">
-          </div>
-          <div class="xl:max-w-2xl lg:max-w-xl max-w-md text-xl">
-            <p>
-              1. Speed × Quality（速さと質を両立する）
-              小さく早く動きながらも、アウトプットには妥協しない。 機動力とクオリティ、その両立こそが競争力です。
-            </p><br>
-            <p>
-              2. Cross-thinking（視点を横断し、可能性を広げる）
-              ITだけ、デザインだけではない。 異なる分野や文化を越えて、新しい価値をつくる発想力を大切にします。
-            </p><br>
-            <p>
-              3. Stay Storyteller（すべての仕事に“物語”を込める）
-              私たちは単なる“代行業者”ではなく、お客様の物語を共に創る仲間。 関わるすべての仕事に、意味と想いを宿します。
-            </p>
-          </div>
-        </div>
-      </section>
-  
+                    <!-- Center Logo Circle -->
+                    <div
+                        class="absolute sm:static w-40 h-40 lg:w-[350px] lg:h-[350px] border border-2 border-dotted border-white/40 rounded-full bg-radial from-45% to-100% to-cyan-400/90 flex items-center justify-center z-20">
+                        <img src="./assets/img/favicon.png" alt="Center Logo" class="w-16 h-16 sm:w-20 sm:h-20" />
+                    </div>
+
+                    <!-- Vision Circle -->
+                    <div
+                        class="w-64 h-64 lg:w-[450px] lg:h-[450px] rounded-full border border-2 border-dotted border-white/40 bg-radial from-transparent from-50% to-230% to-cyan-400 text-white flex flex-col items-center justify-center px-4 z-10 sm:ml-[-5rem]">
+                        <h3 class="text-2xl font-bold mb-1 lg:mb-24">ビジョン</h3>
+                        <p class="text-xl leading-relaxed">
+                            挑戦と変化に強い、<br>現代型ビジネス集団へ。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class=" bg-[#051a33] py-10 md:py-20 px-10">
+            <div class="flex flex-col lg:flex-row gap-7 items-center justify-center">
+                <div>
+                    <img src="./assets/img/mission1.png" alt="" class="px-10">
+                </div>
+                <div class="xl:max-w-2xl lg:max-w-xl max-w-md text-xl">
+                    <p>
+                        ロイヤルストーリーは、ただの開発会社でも、制作会社でも、飲食企業でもありません。 私たちは「人」「ビジネス」「社会」の中にある課題や想いを、創造的に形にすることを使命としています。
+                        その手段は、ITであり、デザインであり、広告であり、食の体験でもあります。 ジャンルの枠を超えて、お客様と共に“物語”を紡ぎ、価値のある変化を生み出す存在であり続けます。
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-7 items-center justify-center">
+                <div>
+                    <img src="./assets/img/mission2.png" alt="" class="px-10">
+                </div>
+                <div class="xl:max-w-2xl lg:max-w-xl max-w-md text-xl">
+                    <p>不確実性の高い時代において、必要なのは“多様性”と“実行力”。 ロイヤルストーリーは、1つの事業に依存せず、**常に挑戦と適応を繰り返す「変化型組織」**を目指します。</p><br>
+
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>ビジネスの変化に柔軟に対応できるチーム力</li>
+                        <li>分野を超えて連携し、シナジーを生み出す構造</li>
+                        <li>自分たちのやり方を自分たちで創り続ける創造性</li>
+                    </ul>
+
+                    <br>
+                    <p>技術と創造、戦略と実行、人と人を結びながら、持続可能で柔軟なビジネスプラットフォームを築いていきます。</p>
+                </div>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-7 items-center justify-center">
+                <div>
+                    <img src="./assets/img/mission3.png" alt="" class="px-10">
+                </div>
+                <div class="xl:max-w-2xl lg:max-w-xl max-w-md text-xl">
+                    <p>
+                        1. Speed × Quality（速さと質を両立する）
+                        小さく早く動きながらも、アウトプットには妥協しない。 機動力とクオリティ、その両立こそが競争力です。
+                    </p><br>
+                    <p>
+                        2. Cross-thinking（視点を横断し、可能性を広げる）
+                        ITだけ、デザインだけではない。 異なる分野や文化を越えて、新しい価値をつくる発想力を大切にします。
+                    </p><br>
+                    <p>
+                        3. Stay Storyteller（すべての仕事に“物語”を込める）
+                        私たちは単なる“代行業者”ではなく、お客様の物語を共に創る仲間。 関わるすべての仕事に、意味と想いを宿します。
+                    </p>
+                </div>
+            </div>
+        </section>
 
 
-  </main>
-  <div class="bg-[#051a33] overflow-hidden whitespace-nowrap">
-      <div class="inline-block animate-scroll-text text-white font-extrabold text-8xl py-4" style="animation: scroll-text 40s linear infinite;">
-        LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY
-      </div>
-  </div>
-  <footer class="bg-[#051a33] text-white px-6 py-12">
 
-    <div class="max-w-7xl mx-auto flex-none md:flex gap-20 xl:gap-40 lg:gap-32 md:gap-24">
-        <!-- Logo & Address -->
-      <div class="space-y-4 text-center md:w-1/4 m-auto">
-        <img src="./assets/img/favicon.png" alt="Royal Story Logo" class="w-24 h-24 mx-auto">
-        <p class="text-base m-auto">
-          合同会社ロイヤルストーリー<br>
-          (Royal Story LLC)<br>
-          東京都渋谷区桜丘町23-17<br>
-          シティコート桜丘408<br>
-          〒0110-03-021501
-        </p>
-      </div>
-      
-      <div class="flex md:flex-col sm:flex-row justify-evenly mt-8 md:mt-0">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-
-          <!-- 企業情報 -->
-          <div>
-            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">企業情報</h3>
-            <ul class="space-y-1 text-sm">
-              <li class="hover:text-teal-300 cursor-pointer">代表メッセージ</li>
-              <li class="hover:text-teal-300 cursor-pointer">ビジョン・ミッション</li>
-              <li class="hover:text-teal-300 cursor-pointer">会社概要</li>
-            </ul>
-          </div>
-    
-          <!-- 事業紹介 -->
-          <div>
-            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">事業紹介</h3>
-            <ul class="space-y-1 text-sm">
-              <li class="hover:text-teal-300 cursor-pointer">システム開発・ITソリューション</li>
-              <li class="hover:text-teal-300 cursor-pointer">Web制作・デザイン</li>
-              <li class="hover:text-teal-300 cursor-pointer">広告・プロモーション</li>
-              <li class="hover:text-teal-300 cursor-pointer">外食事業</li>
-            </ul>
-          </div>
-    
-          <!-- メール & SNS -->
-          <div class="space-y-4 ml-4 sm:inline hidden">
-            <!-- Email Input -->
-            <div class="flex items-center border border-cyan-400 rounded overflow-hidden shadow-[0_0_7px_#0ABCED]">
-              <input type="email" placeholder="example@gmail.com" class="bg-transparent px-3 py-2 text-sm text-gray-300 focus:outline-none sm:w-full">
-              <button class="bg-cyan-400 px-3 py-2 text-white text-base shadow-[0_0_7px_#0ABCED] cursor-pointer">
-                →
-              </button>
-            </div>
-
-            <!-- Social Media Icons -->
-            <div class="flex justify-evenly space-x-3 text-[#051a33] text-xs">
-              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
-                <i class="fab fa-facebook-f"></i>
-              </div>
-              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
-                <i class="fab fa-twitter"></i>
-              </div>
-              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
-                <i class="fab fa-discord"></i>
-              </div>
-              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
-                <i class="fab fa-instagram"></i>
-              </div>
-              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
-                <i class="fab fa-tiktok"></i>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Lower Section -->
-        <div class="mt-0 pt-0 md:mt-12 grid grid-cols-1 md:grid-cols-3 grid-rows-[2fr_1fr_1fr] md:grid-rows-none h-full grid gap-4 text-base md:pt-6">
-          <div>
-            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">お知らせ</h3>
-            <ul class="space-y-1">
-              <li class="hover:text-teal-300 cursor-pointer">お知らせ</li>
-              <li class="hover:text-teal-300 cursor-pointer">プレスリリース</li>
-              <li class="hover:text-teal-300 cursor-pointer">メディア掲載</li>
-              <li class="hover:text-teal-300 cursor-pointer">よくある質問</li>
-            </ul>
-          </div>
-          <div class="grid row-span-1"><h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">お問い合わせ</h3></div>
-          <div><h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">プライバシーポリシー</h3></div>        
-        </div>
-      </div>
-       
-         <!-- メール & SNS -->
-        <div class="space-y-4 sm:hidden inline w-[220px] mx-auto">
-          <!-- Email Input -->
-          <div class="flex items-center max-w-[220px] mx-auto border border-cyan-400 rounded overflow-hidden shadow-[0_0_7px_#0ABCED]">
-            <input type="email" placeholder="example@gmail.com" class="bg-transparent px-3 py-2 text-sm text-gray-300 focus:outline-none w-full">
-            <button class="bg-cyan-400 px-3 py-2 text-white text-base shadow-[0_0_7px_#0ABCED] cursor-pointer">
-              →
-            </button>
-          </div>
-
-          <!-- Social Media Icons -->
-          <div class="flex justify-evenly space-x-3 text-[#051a33] text-xs max-w-[220px] mx-auto">
-            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
-              <i class="fab fa-facebook-f"></i>
-            </div>
-            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
-              <i class="fab fa-twitter"></i>
-            </div>
-            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
-              <i class="fab fa-discord"></i>
-            </div>
-            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
-              <i class="fab fa-instagram"></i>
-            </div>
-            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
-              <i class="fab fa-tiktok"></i>
-            </div>
-          </div>
+    </main>
+    <div class="bg-[#051a33] overflow-hidden whitespace-nowrap">
+        <div class="inline-block animate-scroll-text text-white font-extrabold text-8xl py-4"
+            style="animation: scroll-text 40s linear infinite;">
+            LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY
+            LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY
         </div>
     </div>
-  </footer>
-  <div class="flex items-center justify-center text-center text-xs text-white/60 bg-[#041C36] h-[50px]">
-    © 2025 合同会社ロイヤルストーリー All rights reserved.
-  </div>
+    <footer class="bg-[#051a33] text-white px-6 py-12">
+
+        <div class="max-w-7xl mx-auto flex-none md:flex gap-20 xl:gap-40 lg:gap-32 md:gap-24">
+            <!-- Logo & Address -->
+            <div class="space-y-4 text-center md:w-1/4 m-auto">
+                <img src="./assets/img/favicon.png" alt="Royal Story Logo" class="w-24 h-24 mx-auto">
+                <p class="text-base m-auto">
+                    合同会社ロイヤルストーリー<br>
+                    (Royal Story LLC)<br>
+                    東京都渋谷区桜丘町23-17<br>
+                    シティコート桜丘408<br>
+                    〒0110-03-021501
+                </p>
+            </div>
+
+            <div class="flex md:flex-col sm:flex-row justify-evenly mt-8 md:mt-0">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- 企業情報 -->
+                    <div>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300">企業情報</h3>
+                        <ul class="space-y-1 text-sm">
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./top_message.html"
+                                    target="_blank">代表メッセージ</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./mission.html"
+                                    target="_blank">ビジョン・ミッション</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./about_company.html"
+                                    target="_blank">会社概要</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 事業紹介 -->
+                    <div>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300">事業紹介</h3>
+                        <ul class="space-y-1 text-sm">
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business01.html"
+                                    target="_blank">システム開発・ITソリューション</a></li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business02.html"
+                                    target="_blank">Web制作・デザイン</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business03.html"
+                                    target="_blank">広告・プロモーション</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business04.html"
+                                    target="_blank">外食事業</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- メール & SNS -->
+                    <div class="space-y-4 ml-4 sm:inline hidden">
+                        <!-- Email Input -->
+                        <div
+                            class="flex items-center border border-cyan-400 rounded overflow-hidden shadow-[0_0_7px_#0ABCED]">
+                            <input type="email" placeholder="example@gmail.com"
+                                class="bg-transparent px-3 py-2 text-sm text-gray-300 focus:outline-none sm:w-full">
+                            <button
+                                class="bg-cyan-400 px-3 py-2 text-white text-base shadow-[0_0_7px_#0ABCED] cursor-pointer">
+                                →
+                            </button>
+                        </div>
+
+                        <!-- Social Media Icons -->
+                        <div class="flex justify-evenly space-x-3 text-[#051a33] text-xs">
+                            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                                <i class="fab fa-facebook-f"></i>
+                            </div>
+                            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                                <i class="fab fa-twitter"></i>
+                            </div>
+                            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                                <i class="fab fa-discord"></i>
+                            </div>
+                            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Lower Section -->
+                <div
+                    class="mt-0 pt-0 md:mt-12 grid grid-cols-1 md:grid-cols-3 grid-rows-[2fr_1fr_1fr] md:grid-rows-none h-full grid gap-4 text-base md:pt-6">
+                    <div>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300 "><a href="./news.html"
+                                target="_blank">お知らせ</a></h3>
+                        <ul class="space-y-1">
+                            <li class="hover:text-teal-300 cursor-pointer">お知らせ</li>
+                            <li class="hover:text-teal-300 cursor-pointer">プレスリリース</li>
+                            <li class="hover:text-teal-300 cursor-pointer">メディア掲載</li>
+                            <li class="hover:text-teal-300 cursor-pointer">よくある質問</li>
+                        </ul>
+                    </div>
+                    <div class="grid row-span-1">
+                        <h3 class="font-semibold mb-5 hover:text-teal-300"><a href="./contact.html"
+                                target="_blank">お問い合わせ</a></h3>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300"><a href="./privacy_policy.html"
+                                target="_blank">プライバシーポリシー</a></h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- メール & SNS -->
+            <div class="space-y-4 sm:hidden inline w-[220px] mx-auto">
+                <!-- Email Input -->
+                <div
+                    class="flex items-center max-w-[220px] mx-auto border border-cyan-400 rounded overflow-hidden shadow-[0_0_7px_#0ABCED]">
+                    <input type="email" placeholder="example@gmail.com"
+                        class="bg-transparent px-3 py-2 text-sm text-gray-300 focus:outline-none w-full">
+                    <button class="bg-cyan-400 px-3 py-2 text-white text-base shadow-[0_0_7px_#0ABCED] cursor-pointer">
+                        →
+                    </button>
+                </div>
+
+                <!-- Social Media Icons -->
+                <div class="flex justify-evenly space-x-3 text-[#051a33] text-xs max-w-[220px] mx-auto">
+                    <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+                        <i class="fab fa-twitter"></i>
+                    </div>
+                    <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+                        <i class="fab fa-discord"></i>
+                    </div>
+                    <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="flex items-center justify-center text-center text-xs text-white/60 bg-[#041C36] h-[50px]">
+        © 2025 合同会社ロイヤルストーリー All rights reserved.
+    </div>
 </body>
 <script src="./assets/js/main.js"></script>
+
 </html>
-
-

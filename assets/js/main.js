@@ -9,3 +9,11 @@ menuButton.addEventListener('click', () => {
 closeButton.addEventListener('click', () => {
   mobileMenu.classList.add('translate-x-full');
 });
+
+document.getElementById('scroll-down-btn')?.addEventListener('click', function () {
+  // Scroll to the next section smoothly
+  const nextSection = document.querySelector('main section:nth-of-type(2)');
+  if (nextSection) {
+    nextSection.scrollIntoView({ behavior: 'smooth' });
+  }
+});

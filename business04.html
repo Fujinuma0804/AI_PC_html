@@ -19,21 +19,49 @@
             <div class="flex justify-between items-center h-16">
                 <!-- Logo -->
                 <div class="flex-shrink-0">
-                    <img class="h-10" src="./assets/img/logo.png" alt="Royal Story Logo">
+                    <a href="./index.html"><img class="h-10" src="./assets/img/logo.png" alt="Royal Story Logo"></a>
                 </div>
 
                 <!-- Desktop Menu -->
                 <nav class="hidden md:flex space-x-6 text-base">
-                    <a href="#" class="hover:text-teal-300">企業情報</a>
-                    <a href="#" class="hover:text-teal-300">事業紹介</a>
-                    <a href="#" class="hover:text-teal-300">お知らせ</a>
-                    <a href="#" class="hover:text-teal-300">お問い合わせ</a>
-                    <a href="#" class="hover:text-teal-300">プライバシーポリシー</a>
+                    <li class="flex relative group">
+                        <a href="#" class="hover:text-teal-300">企業情報</a>
+                        <ul
+                            class="absolute bg-[#041C36] p-3 w-52 top-6 transform scale-0 group-hover:scale-100 transition duration-150 ease-in-out origin-top shadow-lg">
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./top_message.html"
+                                    target="_blank">代表メッセージ</a>
+                            </li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./mission.html"
+                                    target="_blank">ビジョン・ミッション</a>
+                            </li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./about_company.html"
+                                    target="_blank">会社概要</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="flex relative group">
+                        <a href="#" class="hover:text-teal-300">事業紹介</a>
+                        <ul
+                            class="absolute bg-[#041C36] p-3 w-64 top-6 transform scale-0 group-hover:scale-100 transition duration-150 ease-in-out origin-top shadow-lg">
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business01.html"
+                                    target="_blank">システム開発・ITソリューション</a></li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business02.html"
+                                    target="_blank">Web制作・デザイン</a></li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business03.html"
+                                    target="_blank">広告・プロモーション</a></li>
+                            <li class="text-sm hover:text-teal-300 leading-8"><a href="./business04.html"
+                                    target="_blank">外食事業</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <a href="./news.html" target="_blank" class="hover:text-teal-300">お知らせ</a>
+                    <a href="./contact.html" target="_blank" class="hover:text-teal-300">お問い合わせ</a>
+                    <a href="./privacy_policy.html" target="_blank" class="hover:text-teal-300">プライバシーポリシー</a>
                 </nav>
 
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden">
-                    <button id="menu-button" class="text-white focus:outline-none">
+                    <button id="menu-button" class="text-white focus:outline-none cursor-pointer">
                         ☰
                     </button>
                 </div>
@@ -44,13 +72,40 @@
         <div id="mobile-menu"
             class="md:hidden fixed top-0 right-0 w-2/3 h-full bg-[#062238] transform translate-x-full transition-transform duration-300 ease-in-out z-50">
             <div class="p-4">
-                <button id="close-button" class="text-white text-2xl float-right">×</button>
-                <nav class="mt-10 space-y-4 text-sm">
+                <button id="close-button" class="text-white text-2xl float-right cursor-pointer">×</button>
+                <nav class="mt-12 text-sm space-y-4">
+
                     <a href="#" class="block hover:text-teal-300">企業情報</a>
+                    <ul
+                        class=" pl-3 w-52 text-white transform group-hover:scale-100 transition duration-150 ease-in-out origin-top">
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./top_message.html"
+                                target="_blank">代表メッセージ</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./mission.html"
+                                target="_blank">ビジョン・ミッション</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./about_company.html"
+                                target="_blank">会社概要</a>
+                        </li>
+                    </ul>
                     <a href="#" class="block hover:text-teal-300">事業紹介</a>
-                    <a href="#" class="block hover:text-teal-300">お知らせ</a>
-                    <a href="#" class="block hover:text-teal-300">お問い合わせ</a>
-                    <a href="#" class="block hover:text-teal-300">プライバシーポリシー</a>
+                    <ul
+                        class="pl-3 w-64  transform group-hover:scale-100 transition duration-150 ease-in-out origin-top">
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business01.html"
+                                target="_blank">システム開発・ITソリューション</a></li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business02.html"
+                                target="_blank">Web制作・デザイン</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business03.html"
+                                target="_blank">広告・プロモーション</a>
+                        </li>
+                        <li class="text-sm hover:text-teal-300 leading-8"><a href="./business04.html"
+                                target="_blank">外食事業</a>
+                        </li>
+                    </ul>
+                    <a href="./news.html" target="_blank" class="block hover:text-teal-300">お知らせ</a>
+                    <a href="./contact.html" target="_blank" class="block hover:text-teal-300">お問い合わせ</a>
+                    <a href="./privacy_policy.html" target="_blank" class="block hover:text-teal-300">プライバシーポリシー</a>
                 </nav>
             </div>
         </div>
@@ -199,22 +254,34 @@
 
                     <!-- 企業情報 -->
                     <div>
-                        <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">企業情報</h3>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300">企業情報</h3>
                         <ul class="space-y-1 text-sm">
-                            <li class="hover:text-teal-300 cursor-pointer">代表メッセージ</li>
-                            <li class="hover:text-teal-300 cursor-pointer">ビジョン・ミッション</li>
-                            <li class="hover:text-teal-300 cursor-pointer">会社概要</li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./top_message.html"
+                                    target="_blank">代表メッセージ</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./mission.html"
+                                    target="_blank">ビジョン・ミッション</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./about_company.html"
+                                    target="_blank">会社概要</a>
+                            </li>
                         </ul>
                     </div>
 
                     <!-- 事業紹介 -->
                     <div>
-                        <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">事業紹介</h3>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300">事業紹介</h3>
                         <ul class="space-y-1 text-sm">
-                            <li class="hover:text-teal-300 cursor-pointer">システム開発・ITソリューション</li>
-                            <li class="hover:text-teal-300 cursor-pointer">Web制作・デザイン</li>
-                            <li class="hover:text-teal-300 cursor-pointer">広告・プロモーション</li>
-                            <li class="hover:text-teal-300 cursor-pointer">外食事業</li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business01.html"
+                                    target="_blank">システム開発・ITソリューション</a></li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business02.html"
+                                    target="_blank">Web制作・デザイン</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business03.html"
+                                    target="_blank">広告・プロモーション</a>
+                            </li>
+                            <li class="hover:text-teal-300 cursor-pointer"><a href="./business04.html"
+                                    target="_blank">外食事業</a></li>
                         </ul>
                     </div>
 
@@ -250,12 +317,15 @@
                             </div>
                         </div>
                     </div>
+
                 </div>
+
                 <!-- Lower Section -->
                 <div
                     class="mt-0 pt-0 md:mt-12 grid grid-cols-1 md:grid-cols-3 grid-rows-[2fr_1fr_1fr] md:grid-rows-none h-full grid gap-4 text-base md:pt-6">
                     <div>
-                        <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">お知らせ</h3>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300 "><a href="./news.html"
+                                target="_blank">お知らせ</a></h3>
                         <ul class="space-y-1">
                             <li class="hover:text-teal-300 cursor-pointer">お知らせ</li>
                             <li class="hover:text-teal-300 cursor-pointer">プレスリリース</li>
@@ -264,10 +334,12 @@
                         </ul>
                     </div>
                     <div class="grid row-span-1">
-                        <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">お問い合わせ</h3>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300"><a href="./contact.html"
+                                target="_blank">お問い合わせ</a></h3>
                     </div>
                     <div>
-                        <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">プライバシーポリシー</h3>
+                        <h3 class="font-semibold mb-5 hover:text-teal-300"><a href="./privacy_policy.html"
+                                target="_blank">プライバシーポリシー</a></h3>
                     </div>
                 </div>
             </div>
