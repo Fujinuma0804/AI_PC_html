@@ -52,6 +52,18 @@
     background-position: center;
   }
 
+  .bg-business03 {
+    background-image: url('../../assets/img/fv_business03.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-business04 {
+    background-image: url('../../assets/img/fv_business04.png');
+    background-size: cover;
+    background-position: center;
+  }
+
 @keyframes scroll-text {
   0% { transform: translateX(0%); }
   100% { transform: translateX(-50%); }
