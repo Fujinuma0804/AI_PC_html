@@ -4,8 +4,50 @@
     background-position: center;
   }
 
-  .bg-circuit111 {
-    background-image: url('../../assets/img/111.png');
+  .bg-top-message {
+    background-image: url('../../assets/img/fv_top_message.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-mission {
+    background-image: url('../../assets/img/fv_mission.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-company {
+    background-image: url('../../assets/img/fv_about_company.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-news {
+    background-image: url('../../assets/img/fv_news.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-privacy-policy {
+    background-image: url('../../assets/img/fv_privacy_policy.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-contact {
+    background-image: url('../../assets/img/fv_contact.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-business01 {
+    background-image: url('../../assets/img/fv_business01.png');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-business02 {
+    background-image: url('../../assets/img/fv_business02.png');
     background-size: cover;
     background-position: center;
   }

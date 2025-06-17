@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROYAL STORY</title>
+  <link rel="icon" href="./assets/img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-gray-900 text-white">
+
+  <header class="bg-[#041C36] fixed top-0 left-0 w-full z-50 shadow-lg">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <div class="flex-shrink-0">
+          <img class="h-10" src="./assets/img/logo.png" alt="Royal Story Logo">
+        </div>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex space-x-6 text-base">
+          <a href="#" class="hover:text-teal-300">企業情報</a>
+          <a href="#" class="hover:text-teal-300">事業紹介</a>
+          <a href="#" class="hover:text-teal-300">お知らせ</a>
+          <a href="#" class="hover:text-teal-300">お問い合わせ</a>
+          <a href="#" class="hover:text-teal-300">プライバシーポリシー</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden">
+          <button id="menu-button" class="text-white focus:outline-none">
+            ☰
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Sidebar -->
+    <div id="mobile-menu"
+      class="md:hidden fixed top-0 right-0 w-2/3 h-full bg-[#062238] transform translate-x-full transition-transform duration-300 ease-in-out z-50">
+      <div class="p-4">
+        <button id="close-button" class="text-white text-2xl float-right">×</button>
+        <nav class="mt-10 space-y-4 text-sm">
+          <a href="#" class="block hover:text-teal-300">企業情報</a>
+          <a href="#" class="block hover:text-teal-300">事業紹介</a>
+          <a href="#" class="block hover:text-teal-300">お知らせ</a>
+          <a href="#" class="block hover:text-teal-300">お問い合わせ</a>
+          <a href="#" class="block hover:text-teal-300">プライバシーポリシー</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main class="bg-[#041C36]">
+    <section class="bg-privacy-policy min-h-screen flex flex-col px-8 md:px-28 pt-[480px] relative"> <!-- Japanese Heading -->
+      <p class="text-xl sm:text-3xl md:text-5xl font-bold leading-relaxed relative">
+        お客様の大切な情報を、<br>誠実に守ります。
+      </p>
+      <div>
+        <img src="./assets/img/privacy_polity.png" alt="" class="absolute bottom-0 left-0 object-cover ">
+      </div>
+    </section>
+    <section class="bg-[#051a33] text-white py-32 px-6">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-xl md:text-2xl font-bold mb-6 leading-relaxed">
+          株式会社QRL（以下「当社」といいます）は、個人情報の保護に関する法令、条令およびその他の規範を遵守し、以下の方針にしたがって適正な取り扱いに努めます。
+        </h2>
+        <hr>
+    
+        <!-- 項目1 -->
+        <div class="pt-4 mt-4">
+          <h3 class="font-bold mb-1">1. 法令の遵守</h3><br>
+          <p class="text-sm leading-relaxed">
+            当社は個人情報を取り扱うにあたり、個人情報の保護に関する法律および関係する法令、ガイドラインを遵守します。
+          </p>
+        </div>
+        <hr class="mx-10 mt-10">
+        <!-- 項目2 -->
+        <div class="pt-4 mt-4">
+          <h3 class="font-bold mb-1">2. 個人情報の取得・利用</h3><br>
+          <p class="text-sm leading-relaxed">
+            当社は、ホームページを通して得た個人情報については保護に細心の注意を払います。また、お問い合わせいただいた内容に対する回答として、当社から電子メール等のご連絡の際に利用いたします。
+          </p>
+        </div>
+        <hr class="mx-10 mt-10">
+        <!-- 項目3 -->
+        <div class="pt-4 mt-4">
+          <h3 class="font-bold mb-1">3. 個人情報の管理と保護</h3><br>
+          <p class="text-sm leading-relaxed">
+            当社は個人情報の漏洩・滅失等を防止するために安全保護に努めます。また、個人情報を正確に保つよう個人情報の適切な管理を行います。
+          </p>
+        </div>
+        <hr class="mx-10 mt-10">
+        <!-- 項目4 -->
+        <div class="pt-4 mt-4">
+          <h3 class="font-bold mb-1">4. 第三者への提供</h3><br>
+          <p class="text-sm leading-relaxed">
+            当社は収集した個人情報について、あらかじめお客様の承諾なく第三者に開示・提供すること、また利用目的の範囲を超えて利用することはございません。ただし法令の定めに基づく場合は除きます。
+          </p>
+        </div>
+        <hr class="mx-10 mt-10">
+        <!-- 項目5 -->
+        <div class="pt-4 mt-4">
+          <h3 class="font-bold mb-1">5. プライバシーポリシーの変更</h3><br>
+          <p class="text-sm leading-relaxed">
+            本プライバシーポリシーの内容は、必要に応じて変更することがあります。その際は本ページにて変更内容をお知らせします。
+          </p>
+        </div>
+        <hr class="my-10">
+      </div>
+    </section>
+    
+  </main>
+  <div class="bg-[#051a33] overflow-hidden whitespace-nowrap">
+    <div class="inline-block animate-scroll-text text-white font-extrabold text-8xl py-4"
+      style="animation: scroll-text 40s linear infinite;">
+      LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL
+      STORY LOYAL STORY LOYAL STORY LOYAL STORY LOYAL STORY
+    </div>
+  </div>
+  <footer class="bg-[#051a33] text-white px-6 py-12">
+
+    <div class="max-w-7xl mx-auto flex-none md:flex gap-20 xl:gap-40 lg:gap-32 md:gap-24">
+      <!-- Logo & Address -->
+      <div class="space-y-4 text-center md:w-1/4 m-auto">
+        <img src="./assets/img/favicon.png" alt="Royal Story Logo" class="w-24 h-24 mx-auto">
+        <p class="text-base m-auto">
+          合同会社ロイヤルストーリー<br>
+          (Royal Story LLC)<br>
+          東京都渋谷区桜丘町23-17<br>
+          シティコート桜丘408<br>
+          〒0110-03-021501
+        </p>
+      </div>
+
+      <div class="flex md:flex-col sm:flex-row justify-evenly mt-8 md:mt-0">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <!-- 企業情報 -->
+          <div>
+            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">企業情報</h3>
+            <ul class="space-y-1 text-sm">
+              <li class="hover:text-teal-300 cursor-pointer">代表メッセージ</li>
+              <li class="hover:text-teal-300 cursor-pointer">ビジョン・ミッション</li>
+              <li class="hover:text-teal-300 cursor-pointer">会社概要</li>
+            </ul>
+          </div>
+
+          <!-- 事業紹介 -->
+          <div>
+            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">事業紹介</h3>
+            <ul class="space-y-1 text-sm">
+              <li class="hover:text-teal-300 cursor-pointer">システム開発・ITソリューション</li>
+              <li class="hover:text-teal-300 cursor-pointer">Web制作・デザイン</li>
+              <li class="hover:text-teal-300 cursor-pointer">広告・プロモーション</li>
+              <li class="hover:text-teal-300 cursor-pointer">外食事業</li>
+            </ul>
+          </div>
+
+          <!-- メール & SNS -->
+          <div class="space-y-4 ml-4 sm:inline hidden">
+            <!-- Email Input -->
+            <div class="flex items-center border border-cyan-400 rounded overflow-hidden shadow-[0_0_7px_#0ABCED]">
+              <input type="email" placeholder="example@gmail.com"
+                class="bg-transparent px-3 py-2 text-sm text-gray-300 focus:outline-none sm:w-full">
+              <button class="bg-cyan-400 px-3 py-2 text-white text-base shadow-[0_0_7px_#0ABCED] cursor-pointer">
+                →
+              </button>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="flex justify-evenly space-x-3 text-[#051a33] text-xs">
+              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                <i class="fab fa-facebook-f"></i>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                <i class="fab fa-twitter"></i>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                <i class="fab fa-discord"></i>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                <i class="fab fa-instagram"></i>
+              </div>
+              <div class="w-4 h-4 rounded-full bg-cyan-400 text-center ">
+                <i class="fab fa-tiktok"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Lower Section -->
+        <div
+          class="mt-0 pt-0 md:mt-12 grid grid-cols-1 md:grid-cols-3 grid-rows-[2fr_1fr_1fr] md:grid-rows-none h-full grid gap-4 text-base md:pt-6">
+          <div>
+            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">お知らせ</h3>
+            <ul class="space-y-1">
+              <li class="hover:text-teal-300 cursor-pointer">お知らせ</li>
+              <li class="hover:text-teal-300 cursor-pointer">プレスリリース</li>
+              <li class="hover:text-teal-300 cursor-pointer">メディア掲載</li>
+              <li class="hover:text-teal-300 cursor-pointer">よくある質問</li>
+            </ul>
+          </div>
+          <div class="grid row-span-1">
+            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">お問い合わせ</h3>
+          </div>
+          <div>
+            <h3 class="font-semibold mb-5 hover:text-teal-300 cursor-pointer">プライバシーポリシー</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- メール & SNS -->
+      <div class="space-y-4 sm:hidden inline w-[220px] mx-auto">
+        <!-- Email Input -->
+        <div
+          class="flex items-center max-w-[220px] mx-auto border border-cyan-400 rounded overflow-hidden shadow-[0_0_7px_#0ABCED]">
+          <input type="email" placeholder="example@gmail.com"
+            class="bg-transparent px-3 py-2 text-sm text-gray-300 focus:outline-none w-full">
+          <button class="bg-cyan-400 px-3 py-2 text-white text-base shadow-[0_0_7px_#0ABCED] cursor-pointer">
+            →
+          </button>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="flex justify-evenly space-x-3 text-[#051a33] text-xs max-w-[220px] mx-auto">
+          <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+            <i class="fab fa-facebook-f"></i>
+          </div>
+          <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+            <i class="fab fa-twitter"></i>
+          </div>
+          <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+            <i class="fab fa-discord"></i>
+          </div>
+          <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+            <i class="fab fa-instagram"></i>
+          </div>
+          <div class="w-4 h-4 rounded-full bg-cyan-400 text-center">
+            <i class="fab fa-tiktok"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="flex items-center justify-center text-center text-xs text-white/60 bg-[#041C36] h-[50px]">
+    © 2025 合同会社ロイヤルストーリー All rights reserved.
+  </div>
+</body>
+<script src="./assets/js/main.js"></script>
+
+</html>
